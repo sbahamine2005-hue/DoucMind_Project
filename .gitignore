@@ -2,27 +2,15 @@
 .env
 .env.*
 !.env.example
-
-# Virtual environment
 amine_nlp_project/Lib/
 amine_nlp_project/Scripts/
 amine_nlp_project/Include/
 amine_nlp_project/share/
 amine_nlp_project/pyvenv.cfg
-
-# Python cache
 __pycache__/
 *.pyc
 
-# Rest of the virtual environment
-amine_nlp_project/etc/
-
-# Generated data
 my_rag_stor/
 chat_history.json
-
-# Personal documents
 uploads/
-
-# Streamlit secrets
 .streamlit/secrets.toml
