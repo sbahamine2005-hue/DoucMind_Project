@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "question": "How long does it take to boil an egg?",
+    "answer": "It depends on many things.",
+    "critique": "Failed because the question does not say which result is wanted. The user wants a hard-boiled egg, starting in already boiling water.",
+    "expected_intent": "Time to hard-boil an egg placed in boiling water"
+  },
+  {
+    "id": 2,
+    "question": "Who won the World Cup?",
+    "answer": "Many teams have won the World Cup.",
+    "critique": "Failed because no sport or year is given. The user means the men's FIFA World Cup of 2022.",
+    "expected_intent": "Winner of the 2022 men's FIFA World Cup"
+  },
+  {
+    "id": 3,
+    "question": "How do I fix the error in Python?",
+    "answer": "There are many kinds of errors in Python.",
+    "critique": "Failed because the error is not named. The user gets 'ModuleNotFoundError: No module named requests'.",
+    "expected_intent": "How to fix ModuleNotFoundError for the requests module"
+  },
+  {
+    "id": 4,
+    "question": "What is a Mercury?",
+    "answer": "Mercury is a word with several meanings.",
+    "critique": "Failed because Mercury is ambiguous. The user is asking about the planet and wants its position in the solar system.",
+    "expected_intent": "Position of the planet Mercury in the solar system"
+  },
+  {
+    "id": 5,
+    "question": "How big is it in Paris?",
+    "answer": "I do not know what you are referring to.",
+    "critique": "Failed because the subject is missing. The user wants the height of the Eiffel Tower.",
+    "expected_intent": "Height of the Eiffel Tower in Paris"
+  },
+  {
+    "id": 6,
+    "question": "Tell me about Java.",
+    "answer": "Java is an island in Indonesia.",
+    "critique": "Failed because the wrong meaning was chosen. The user means the Java programming language and wants its main features.",
+    "expected_intent": "Main features of the Java programming language"
+  },
+  {
+    "id": 7,
+    "question": "How do I make it faster?",
+    "answer": "Try to optimize things.",
+    "critique": "Failed because it does not say what should be faster. The user means a slow SQL query that filters on one column of a large table.",
+    "expected_intent": "How to speed up a slow SQL query filtering one column of a large table"
+  },
+  {
+    "id": 8,
+    "question": "What is the best diet for a cat?",
+    "answer": "A healthy and balanced diet is best.",
+    "critique": "Failed because the answer is too general. The user wants to know how many times a day an adult cat should be fed.",
+    "expected_intent": "Number of meals per day for an adult cat"
+  },
+  {
+    "id": 9,
+    "question": "Can you explain transformers?",
+    "answer": "Transformers are electrical devices that change voltage.",
+    "critique": "Failed because the wrong field was chosen. The user means the Transformer architecture in machine learning, especially self-attention.",
+    "expected_intent": "Explain self-attention in the Transformer machine learning architecture"
+  },
+  {
+    "id": 10,
+    "question": "How much does it cost to join?",
+    "answer": "Membership prices vary.",
+    "critique": "Failed because the club is not named. The user means the yearly fee of the Black Cat Club.",
+    "expected_intent": "Yearly membership fee of the Black Cat Club"
+  },
+  {
+    "id": 11,
+    "question": "When was the war?",
+    "answer": "There have been many wars in history.",
+    "critique": "Failed because the war is not identified. The user wants the start and end years of the First World War.",
+    "expected_intent": "Start and end years of the First World War"
+  },
+  {
+    "id": 12,
+    "question": "How do I install it on Windows?",
+    "answer": "Please download the installer.",
+    "critique": "Failed because the software is not named. The user wants to install Git.",
+    "expected_intent": "How to install Git on Windows"
+  },
+  {
+    "id": 13,
+    "question": "What is the difference between them in Python?",
+    "answer": "They are both useful.",
+    "critique": "Failed because the two things are not named. The user wants to compare lists and tuples.",
+    "expected_intent": "Difference between lists and tuples in Python"
+  },
+  {
+    "id": 14,
+    "question": "Why is my app not working?",
+    "answer": "There could be many reasons.",
+    "critique": "Failed because no symptom is given. The user has a Streamlit app that loses session_state when the browser page is refreshed.",
+    "expected_intent": "Why a Streamlit app loses session_state on page refresh"
+  },
+  {
+    "id": 15,
+    "question": "What temperature does it boil at?",
+    "answer": "Different liquids boil at different temperatures.",
+    "critique": "Failed because the liquid and conditions are missing. The user means pure water at sea level, in Celsius.",
+    "expected_intent": "Boiling point of pure water at sea level in Celsius"
+  }
+]

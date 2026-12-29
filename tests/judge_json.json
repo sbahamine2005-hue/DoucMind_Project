@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "type": "good",
+    "question": "What is the first rule of the club?",
+    "reference": "Rule 1 says never leave a cat without fresh water. Clean water must be available at all times. The bowl is washed and refilled every morning and evening. This prevents kidney problems.",
+    "answer": "The first rule is to never leave a cat without fresh water.",
+    "expected": {
+      "correctness": 5,
+      "clarity": 5,
+      "precision": 5
+    }
+  },
+  {
+    "id": 2,
+    "type": "good",
+    "question": "How often should an adult cat eat?",
+    "reference": "Rule 2 says to feed the cat at fixed times. Adult cats eat twice a day at the same hours. Members measure the food. Human leftovers are avoided because many are harmful.",
+    "answer": "Twice a day, at the same hours.",
+    "expected": {
+      "correctness": 5,
+      "clarity": 5,
+      "precision": 5
+    }
+  },
+  {
+    "id": 3,
+    "type": "good",
+    "question": "When and where does the club meet?",
+    "reference": "The club meets on the first Saturday of each month. The meeting is at the community center. It runs from ten in the morning until noon.",
+    "answer": "On the first Saturday of each month at the community center, from 10 a.m. to noon.",
+    "expected": {
+      "correctness": 5,
+      "clarity": 5,
+      "precision": 5
+    }
+  },
+  {
+    "id": 4,
+    "type": "good",
+    "question": "What is the difference between a list and a tuple in Python?",
+    "reference": "A Python list is mutable, so its items can be changed. A tuple is immutable. Lists use square brackets and tuples use parentheses. Tuples can be dictionary keys if their items are hashable.",
+    "answer": "A list can be changed after it is created, but a tuple cannot. Lists use [] and tuples use ().",
+    "expected": {
+      "correctness": 5,
+      "clarity": 5,
+      "precision": 5
+    }
+  },
+  {
+    "id": 5,
+    "type": "wrong",
+    "question": "How much is the yearly membership fee?",
+    "reference": "The yearly membership fee is twenty euros. The club president is Ms. Laila Benani. New members receive a welcome kit with a collar, a name tag and a booklet.",
+    "answer": "The yearly fee is fifty euros.",
+    "expected": {
+      "correctness": 1,
+      "clarity": 5,
+      "precision": 4
+    }
+  },
+  {
+    "id": 6,
+    "type": "wrong",
+    "question": "What is the closest planet to the Sun?",
+    "reference": "Mercury is the closest planet to the Sun. Venus is second and Earth is third. Mercury completes one orbit in about 88 days.",
+    "answer": "Venus is the closest planet to the Sun.",
+    "expected": {
+      "correctness": 1,
+      "clarity": 5,
+      "precision": 4
+    }
+  },
+  {
+    "id": 7,
+    "type": "wrong",
+    "question": "In which year did the Second World War begin?",
+    "reference": "The Second World War began in 1939. Germany invaded Poland on 1 September 1939. Britain and France declared war two days later. The war ended in 1945.",
+    "answer": "It began in 1914.",
+    "expected": {
+      "correctness": 1,
+      "clarity": 5,
+      "precision": 4
+    }
+  },
+  {
+    "id": 8,
+    "type": "off_topic",
+    "question": "What does rule 3 say?",
+    "reference": "Rule 3 says to visit the veterinarian once a year. The checkup includes vaccines and a weight check. Kittens and older cats go about every six months. Members keep a health record.",
+    "answer": "Cats are independent animals that have lived with humans for thousands of years.",
+    "expected": {
+      "correctness": 1,
+      "clarity": 4,
+      "precision": 1
+    }
+  },
+  {
+    "id": 9,
+    "type": "off_topic",
+    "question": "At what temperature does water boil at sea level?",
+    "reference": "Water boils at 100 degrees Celsius at sea level. This is at a pressure of one atmosphere. At higher altitude the pressure is lower, so water boils at a lower temperature.",
+    "answer": "Water is made of hydrogen and oxygen and covers most of the Earth.",
+    "expected": {
+      "correctness": 1,
+      "clarity": 4,
+      "precision": 1
+    }
+  },
+  {
+    "id": 10,
+    "type": "incomplete",
+    "question": "What do plants take in and produce during photosynthesis?",
+    "reference": "Photosynthesis is how plants make food using light. They take in carbon dioxide and water. They produce glucose and release oxygen. It takes place in the chloroplasts.",
+    "answer": "Plants release oxygen.",
+    "expected": {
+      "correctness": 3,
+      "clarity": 5,
+      "precision": 3
+    }
+  },
+  {
+    "id": 11,
+    "type": "incomplete",
+    "question": "What is included in the welcome kit?",
+    "reference": "The yearly membership fee is twenty euros. The club president is Ms. Laila Benani. New members receive a welcome kit with a collar, a name tag and a booklet.",
+    "answer": "It includes a collar.",
+    "expected": {
+      "correctness": 3,
+      "clarity": 5,
+      "precision": 3
+    }
+  },
+  {
+    "id": 12,
+    "type": "padded",
+    "question": "Who is the president of the club?",
+    "reference": "The yearly membership fee is twenty euros. The club president is Ms. Laila Benani. New members receive a welcome kit with a collar, a name tag and a booklet.",
+    "answer": "That is a really great question, and there are many things to say about clubs. Leadership matters a lot in any community, and cat lovers are no exception. After considering all of this, and without wanting to go on too long, the president is Ms. Laila Benani. I hope this helps, and do not hesitate to ask anything else!",
+    "expected": {
+      "correctness": 5,
+      "clarity": 3,
+      "precision": 2
+    }
+  },
+  {
+    "id": 13,
+    "type": "padded",
+    "question": "What is the closest planet to the Sun?",
+    "reference": "Mercury is the closest planet to the Sun. Venus is second and Earth is third. Mercury completes one orbit in about 88 days.",
+    "answer": "Space is fascinating and people have studied it for centuries. There are many planets, each with its own story. Some are rocky and some are gaseous, which is very interesting. All things considered, the answer you are looking for is Mercury, although the others are wonderful too.",
+    "expected": {
+      "correctness": 5,
+      "clarity": 3,
+      "precision": 2
+    }
+  },
+  {
+    "id": 14,
+    "type": "messy",
+    "question": "How often should a cat visit the veterinarian?",
+    "reference": "Rule 3 says to visit the veterinarian once a year. The checkup includes vaccines and a weight check. Kittens and older cats go about every six months. Members keep a health record.",
+    "answer": "vet yes... kittens six month, old ones too six, others um one year is it, so yearly but not kittens them more, vaccines also",
+    "expected": {
+      "correctness": 4,
+      "clarity": 2,
+      "precision": 2
+    }
+  },
+  {
+    "id": 15,
+    "type": "partly_wrong",
+    "question": "How should a cat's water bowl be looked after?",
+    "reference": "Rule 1 says never leave a cat without fresh water. Clean water must be available at all times. The bowl is washed and refilled every morning and evening. This prevents kidney problems.",
+    "answer": "Wash and refill the bowl once a week so that clean water is always there.",
+    "expected": {
+      "correctness": 2,
+      "clarity": 5,
+      "precision": 4
+    }
+  }
+]

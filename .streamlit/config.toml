@@ -1,0 +1,7 @@
+[theme]
+base = "dark"
+primaryColor = "#06B6D4"              # active buttons and toggles
+backgroundColor = "#0B0F17"           # main background
+secondaryBackgroundColor = "#111827"  # sidebar, cards, inputs
+borderColor = "#233044"
+textColor = "#E6EDF8"
