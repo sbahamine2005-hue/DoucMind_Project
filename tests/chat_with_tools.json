@@ -1,0 +1,17 @@
+[
+  {"id": 1, "tool": "calculate", "question": "Use the calculator: what is 1234 * 5678?", "expected": ["7006652"]},
+  {"id": 2, "tool": "calculate", "question": "Use the calculator: what is the square root of 144 plus 2 to the power of 10?", "expected": ["1036"]},
+  {"id": 3, "tool": "calculate", "question": "Use the calculator: what is (250 + 375) * 4?", "expected": ["2500"]},
+  {"id": 4, "tool": "calculate", "question": "Use the calculator: what is 987654 divided by 3?", "expected": ["329218"]},
+  {"id": 5, "tool": "calculate", "question": "Use the calculator: what is 17 to the power of 3?", "expected": ["4913"]},
+  {"id": 6, "tool": "wikipedia", "question": "Look up Ada Lovelace on Wikipedia. In which year was she born?", "expected": ["1815"]},
+  {"id": 7, "tool": "wikipedia", "question": "Look up the Eiffel Tower on Wikipedia. In which year was it completed?", "expected": ["1889"]},
+  {"id": 8, "tool": "wikipedia", "question": "Look up Marie Curie on Wikipedia. In which fields did she win Nobel Prizes?", "expected": ["physics"]},
+  {"id": 9, "tool": "wikipedia", "question": "Look up Mount Kilimanjaro on Wikipedia. In which country is it?", "expected": ["tanzania"]},
+  {"id": 10, "tool": "wikipedia", "question": "Look up Alan Turing on Wikipedia. In which year was he born?", "expected": ["1912"]},
+  {"id": 11, "tool": "tavily_search", "question": "Search the web: what is the official website of the Python language?", "expected": ["python.org"]},
+  {"id": 12, "tool": "tavily_search", "question": "Search the web: which company develops the Android operating system?", "expected": ["google"]},
+  {"id": 13, "tool": "tavily_search", "question": "Search the web: who created the Linux kernel?", "expected": ["torvalds"]},
+  {"id": 14, "tool": "tavily_search", "question": "Search the web: what is the currency of Japan?", "expected": ["yen"]},
+  {"id": 15, "tool": "tavily_search", "question": "Search the web: in which city is the headquarters of the United Nations?", "expected": ["new york"]}
+]
